@@ -5,7 +5,8 @@ Built with **Streamlit** and **Scikit-Learn**, designed to be ready for **GitHub
 
 ---
 
-## 🚀 Live Experience (Local Demo)
+## 🚀 Live Demo
+[🔗 View Live App](https://hbemkafbavpaafkoxyg6jc.streamlit.app/)
 
 Run the Streamlit app locally to explore the full interactive dashboard, do EDA, and make predictions for single patients or whole datasets.
 
